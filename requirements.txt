@@ -1,0 +1,12 @@
+langchain
+langchain-openai
+langchain-qdrant
+langchain-experimental
+langgraph
+qdrant-client
+pydantic
+langchain-community
+tavily-python
+elevenlabs
+requests
+pydub

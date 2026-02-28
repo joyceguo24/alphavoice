@@ -1,0 +1,16 @@
+secrets.json
+node_modules/
+frontend/.env
+frontend/node_modules/
+.venv/
+backend/.venv/
+backend/outputs/
+frontend/dist/
+frontend/.next/
+frontend/.vercel/
+segments/
+alphavoice_episode.mp3
+alphavoice_script.json
+__pycache__/
+*.pyc
+.DS_Store

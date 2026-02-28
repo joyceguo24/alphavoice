@@ -1,0 +1,13 @@
+fastapi==0.116.1
+uvicorn==0.35.0
+pydantic==2.11.7
+langchain==0.3.27
+langchain-openai==0.3.30
+langchain-google-genai==2.1.10
+langchain-community==0.3.29
+langgraph==0.6.6
+elevenlabs==1.59.0
+pydub==0.25.1
+static-ffmpeg==2.13
+typing_extensions==4.14.1
+requests==2.32.5
