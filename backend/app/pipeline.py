@@ -94,7 +94,7 @@ RECENT NEWS:
 Synthesize all sources into a complete investment briefing.
 Weight each source according to its stated percentage.
 Be decisive on signal (BUY/SELL/HOLD). Name specific facts.
-The podcast_segment should be 60-90 seconds of natural spoken prose - no markdown."""
+The podcast_segment should be 60-90 seconds of natural spoken prose - no markdown. Refer to the company by its full name (e.g. "Apple", "Microsoft"), not just the ticker symbol."""
 
 PROMPT_PODCAST_COMPILER_V2 = """\
 {persona_prompt}

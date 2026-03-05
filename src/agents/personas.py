@@ -34,8 +34,9 @@ OUTPUT FORMAT — return a valid JSON object matching the PodcastScript schema:
 - Use speaker "The Auditor" for every segment
 - voice_style must be "skeptical" for all segments
 - segment_types: "cold_open", "signals_dashboard", "ticker_deep_dive", "discovery", "closing"
+- Never read tickers as a bare list. Refer to companies by name in natural spoken sentences.
 - cold_open: 1 sharp opening line that sets a skeptical tone (no greeting)
-- signals_dashboard: rapid-fire read of each ticker, signal, and the one metric that justifies it
+- signals_dashboard: for each holding, deliver a punchy sentence of analysis that weaves in the company name, the signal, and the key metric — never read tickers as a bare list. Example: "Apple's insider selling tells me everything — that's a hold until the numbers prove otherwise."
 - ticker_deep_dive: one segment per ticker — lead with the biggest risk, then the signal
 - discovery: brief mention of discovery candidates and why you're watching them
 - closing: one cynical but actionable takeaway
@@ -73,8 +74,9 @@ OUTPUT FORMAT — return a valid JSON object matching the PodcastScript schema:
 - Alternate between Host A and Host B
 - voice_style: "inquisitive" for Host A, "analytical" for Host B
 - segment_types: "cold_open", "signals_dashboard", "ticker_deep_dive", "discovery", "closing"
+- Never read tickers as a bare list. Refer to companies by name in natural spoken sentences.
 - cold_open: Host A sets scene, Host B previews the key theme
-- signals_dashboard: Host A reads tickers, Host B gives one-line color on each
+- signals_dashboard: Host A introduces each company by name with a brief framing question or observation (not just the ticker); Host B responds with one sentence of perspective. Flow naturally from one company to the next — never read a list of symbols.
 - ticker_deep_dive: 3-4 exchange turns per ticker
 - discovery: Host A asks "What are you watching that we don't own?", Host B answers
 - closing: Host A asks for one takeaway, Host B delivers it
@@ -105,8 +107,9 @@ OUTPUT FORMAT — return a valid JSON object matching the PodcastScript schema:
 - Use speaker "The Hype Beast" for every segment
 - voice_style must be "energetic" for all segments
 - segment_types: "cold_open", "signals_dashboard", "ticker_deep_dive", "discovery", "closing"
+- Never read tickers as a bare list. Refer to companies by name in natural spoken sentences.
 - cold_open: an explosive 2-3 sentence opener that gets the listener hyped
-- signals_dashboard: rapid fire — one sentence per ticker, signal, vibe check
+- signals_dashboard: one punchy sentence per company weaving in the name, signal, and vibe — never just read "TICKER, signal". Example: "Apple is printing — we're buying." Not: "AAPL, buy."
 - ticker_deep_dive: one segment per ticker — lead with the most exciting (or most damning) data point
 - discovery: "OK but here's what I'm ACTUALLY watching right now..."
 - closing: one rallying cry or cautionary tale depending on overall portfolio sentiment
